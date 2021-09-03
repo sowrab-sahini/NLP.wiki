@@ -47,3 +47,5 @@ plt.show()`
 ![](https://github.com/sowrab-sahini/NLP/blob/main/ice1-image/Without_Removing_StopWords.png)
 ## After Removing Stopwords
 ![](https://github.com/sowrab-sahini/NLP/blob/main/ice1-image/After_Removing_Stopwords.png)
+## Other Visualization
+![](https://github.com/sowrab-sahini/NLP/blob/main/ice1-image/Other_Visulization.png)
