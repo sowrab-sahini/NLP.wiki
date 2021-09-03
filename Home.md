@@ -43,5 +43,7 @@ final.plot(10,cumulative= False)
 #Plotting Bar graph as other form of frequency visualization
 plt.bar(keys[0:10], values[0:10], color='green')
 plt.show()`
+## Before Removing Stopwords
+![](https://github.com/sowrab-sahini/NLP/blob/main/ice1-image/Without_Removing_StopWords.png)
 ## After Removing Stopwords
 ![](https://github.com/sowrab-sahini/NLP/blob/main/ice1-image/After_Removing_Stopwords.png)
