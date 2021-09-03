@@ -1,6 +1,6 @@
 # ICE - 1
 ## Exercise 1 
-
+[ICE-1](https://github.com/sowrab-sahini/NLP/blob/main/ICE-1/ICE1.py)
 ### 1. Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution?
 
 Stopwords are common words in a language such as ‘and’, ‘of’ ‘I’ etc. stopwords are used to convey the information clearly in the real world.   
